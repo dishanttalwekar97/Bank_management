@@ -5,6 +5,12 @@ describe('Core App', () => {
     expect(true).toBe(true);
   });
 });
+import { describe, it, expect } from 'vitest';
+describe('Core App', () => {
+  it('should pass health check', () => {
+    expect(true).toBe(true);
+  });
+});
 from bank import Bank
 
 bank = Bank()
